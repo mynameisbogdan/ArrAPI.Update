@@ -141,5 +141,11 @@
       matchUpdateTypes: ["major"],
       dependencyDashboardApproval: true,
     },
+    {
+      description: "Manually approve major versions for Nuget updates",
+      matchDatasources: ["nuget"],
+      matchUpdateTypes: ["major"],
+      dependencyDashboardApproval: true,
+    },
   ]
 }
