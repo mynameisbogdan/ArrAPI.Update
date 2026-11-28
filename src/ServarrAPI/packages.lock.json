@@ -85,20 +85,20 @@
       },
       "Sentry.AspNetCore": {
         "type": "Direct",
-        "requested": "[7.0.1, )",
-        "resolved": "7.0.1",
-        "contentHash": "FxYSrr9HileJYWR0hWCX3rOdIBYwJpcngOT1oK+TcNenh5Z8m2Sp6kPMUxlminLhnnU4XlTP6RGKEmlfw3AS7Q==",
+        "requested": "[7.1.0, )",
+        "resolved": "7.1.0",
+        "contentHash": "kUc0X0t5QmZr2xx/Oq4eOf6KhThnpDhPbNQNm/XSIETZRMX1AKPd5F8pEcgl+PsjbCDm2So1fYPyRDYOxbkWkg==",
         "dependencies": {
-          "Sentry.Extensions.Logging": "7.0.1"
+          "Sentry.Extensions.Logging": "7.1.0"
         }
       },
       "Sentry.Serilog": {
         "type": "Direct",
-        "requested": "[7.0.1, )",
-        "resolved": "7.0.1",
-        "contentHash": "/Z2fbJCPTiweIEb+5dOkrklDZXZZsWj2xp6I+R+nCWylvYiUa1mVprFFPhpslpdYtn/gXVNU/1H1sRFVWS4Dmg==",
+        "requested": "[7.1.0, )",
+        "resolved": "7.1.0",
+        "contentHash": "vAjOTGf63gTItA3XgzBtzfCSa9+ZFSgC9T+40KNy72XzRup3FdQSXT/EpqKajzdtkAhz7hW58UwQWZ1B9q4IYA==",
         "dependencies": {
-          "Sentry": "7.0.1",
+          "Sentry": "7.1.0",
           "Serilog": "2.10.0"
         }
       },
@@ -366,15 +366,15 @@
       },
       "Sentry": {
         "type": "Transitive",
-        "resolved": "7.0.1",
-        "contentHash": "4hyExeUWArJdiO6VlmwCUHgWPosvasauNpgB6pVP7swuwyahWHRqgWHKwj3t5h18wFezIMte6BmI4dqEzl1TYw=="
+        "resolved": "7.1.0",
+        "contentHash": "bI0DJ6Zr9Q1zjwPku5rTCQ/wiOCTKowqyOhlDCIsuVJSf1a0RbItjJsbH0fTvygJi2wC0KLLxGYqBRr+aA/9Qg=="
       },
       "Sentry.Extensions.Logging": {
         "type": "Transitive",
-        "resolved": "7.0.1",
-        "contentHash": "id2zlzODGIjoU3jqwl/TJ1awJGvAXyI280FdmIMMsPu5lpEN2PbMzBjujDbu8tsLHmDu+sLHDCPbIy8AdGXJOA==",
+        "resolved": "7.1.0",
+        "contentHash": "Xmzb5vurOV+73AvsHdl5IYledSKPOk27pGw6C0E7Ka2RRZ8HeVQSSZscsE/8VKK8jHUwpbpLlDzNuSFL07TcOA==",
         "dependencies": {
-          "Sentry": "7.0.1"
+          "Sentry": "7.1.0"
         }
       },
       "Serilog": {
